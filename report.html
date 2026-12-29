@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="20 个自拟客服问题，三档温度，120 条本地 Qwen3 原文。并排复核两版提示词，标出修复和退步，带走自己的复核清单。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;base-uri 'none';form-action 'none'">
+<title>修好 14 条，又答错 12 条｜客服改版复测 · LedgerLensLab</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="https://github.com/sen2450yang/reply-diff-cn" target="_blank" rel="noreferrer"><svg width="29" height="29" aria-hidden="true" viewBox="0 0 32 32"><path d="M3 4h20v6H9v12H3zM12 13h17v16H12v-6h11v-4H12z" fill="currentColor"/></svg>LedgerLensLab</a>
+<nav><a href="#method">评分方法</a><a class="ink" href="#use">预约复测</a></nav></div></header>
+<main class="wrap">
+<section class="intro"><div><div class="kicker">客户服务实验室 <b>/</b> 01　冲印店</div>
+<h1>修好 <span>14</span> 条，<br>又答错了 12 条。</h1>
+<p>只看总分，改版多过了两条。逐条对照才发现，机器人学会了保护顾客隐私，却开始问收快递的人几点来店里。</p></div>
+<aside aria-label="样例得分"><small>20 道题 × 3 档温度 · 原始判分</small><div class="meter"><div><small>原提示词 A</small><strong>23<em>/60</em></strong></div><div class="line"></div><div><small>改写版 B</small><strong>25<em>/60</em></strong></div></div><p>两版都答对 11 条，都没答好 23 条。<br>先修复退步的场景，再决定是否上线。</p></aside></section>
+<section id="inspect" aria-labelledby="compare">
+<div class="tools"><h2 id="compare">看原话</h2><div id="filters" role="group" aria-label="按原判结果筛选"></div></div>
+<div class="picker"><label>题目<select id="which"></select></label><label>温度<select id="heat"></select></label><div class="walk"><button id="prev" aria-label="上一条">←</button><output id="loc"></output><button id="next" aria-label="下一条">→</button></div></div>
+<div id="story" aria-live="polite" aria-atomic="true"></div>
+<div class="my"><div><strong id="score"></strong><p>点击每条答复下的判定即可改分。筛选沿用原判，改分仅保留到本页关闭或刷新。</p></div><div><button id="reset" disabled>恢复原判</button><button id="save">导出复核清单</button></div></div>
+</section>
+<div class="info"><section id="method"><h2>怎么打分</h2>
+<p>题目来自虚构的河岸冲印店。两版提示词分别在本地 Qwen3-4B-Instruct-2507 上跑同一份新题，每题每版按 0.2、0.5、0.8 三档温度各回答一次。没有真实顾客或订单。</p>
+<p>先检查回复是否完整、动作标签是否正确。A 达到 39 条，B 达到 42 条。再按业务要点逐条复核算价、时间、必问条件、售后路径和隐私处理。答案即使包含正确数字，前后矛盾也判未过。</p>
+<details><summary>这份成绩可以说明什么</summary><p>这是一次小样本回放。20 个问题重复抽样，三档温度共用随机种子，不能当作 60 个独立客户。内容由 Codex 按题目要求复核，包含主观取舍。比如第 23 题只答 22 元，金额对了，没说明免运费，按本题要求记未过。你可以点选不同结论。</p>
+<p>先用另一组 20 题观察失败模式，再改写提示词。此页两版都用同一批新题，上方原分保持不变。要决定能否投入使用，还需客户确认业务标准、复测低频例外和高风险场景。</p></details>
+<a class="plain" href="https://github.com/sen2450yang/reply-diff-cn" target="_blank" rel="noreferrer">打开题库、评分记录和复现代码 ↗</a></section>
+<section id="use"><h2>你改了哪条店规？</h2><p>例如“偏远地区不再包邮”。先拿一对只换地区的问题检查新规，再回放旧例，确认自取和售后没受影响。</p>
+<p>工作室可按版本做验收。提供公开规则或虚构示例，约定必须答对的情况，交付逐题原文、变化原因和下次能复用的测试题。无需提交客户聊天、账号或订单。</p>
+<a class="ink" href="https://ai-zhibao.cn/workers/users/103649" target="_blank" rel="noreferrer">在智包联系工作室 ↗</a>
+<a class="plain" href="https://sen2450yang.github.io/support-routing-eval-cn/" target="_blank" rel="noreferrer">另看客服分流实测 ↗</a></section></div>
+</main>
+<footer><div class="wrap">LedgerLensLab　/　由 Codex 协助制作与评测。全部样例可在本页离线复核。</div></footer>
+<script type="application/json" id="raw">/*ROWS*/</script>
+<script>/*APP*/</script>
+</body></html>

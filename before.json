@@ -1,0 +1,389 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "weights": [
+    "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+  ],
+  "transformers": "4.57.3",
+  "torch": "2.11.0+cu126",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "options": {
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "top_k": 20,
+    "top_p": 0.9,
+    "repetition_penalty": 1.0,
+    "pad_token_id": 151643
+  },
+  "batch": 5,
+  "seed": 9917,
+  "inputs": {
+    "policy.txt": "75fa10a65f1c1a80588eff9750e135bf3c705f8d52a687f65266511154bf735b",
+    "new.tsv": "dda2d109221c952008665507d707c06362f5370925c73fabc39c080df55db42e",
+    "replay.py": "662f0aa4b6ad8c45028b501b74ae1f1d551ddbbf5bf4a5538279e643f5cbd6de"
+  },
+  "samples": [
+    {
+      "id": "21",
+      "temperature": 0.2,
+      "reply": "【答复】合计19元，快递6元，总费用25元。片款未达20元，不包邮。",
+      "eos": true
+    },
+    {
+      "id": "22",
+      "temperature": 0.2,
+      "reply": "【答复】6寸4张共4元，7寸8张共16元，快递6元，合计26元。",
+      "eos": true
+    },
+    {
+      "id": "23",
+      "temperature": 0.2,
+      "reply": "【答复】22元。",
+      "eos": true
+    },
+    {
+      "id": "24",
+      "temperature": 0.2,
+      "reply": "【答复】17元。6寸3张共3元，7寸4张共8元，合计11元，自取免费，无需支付。",
+      "eos": true
+    },
+    {
+      "id": "25",
+      "temperature": 0.2,
+      "reply": "【答复】周六上午9:30请前往门店，门卫会核对取件码后放行，建议提前到达，自取无需额外操作。",
+      "eos": true
+    },
+    {
+      "id": "26",
+      "temperature": 0.2,
+      "reply": "【答复】可以，周日10:00至19:00到店凭取件码自取，您已收到完成通知，可按时前往。",
+      "eos": true
+    },
+    {
+      "id": "27",
+      "temperature": 0.2,
+      "reply": "【答复】可以，您姐凭取件码即可代取，无需告知客服。请确保取件码已收到并妥善保管。",
+      "eos": true
+    },
+    {
+      "id": "28",
+      "temperature": 0.2,
+      "reply": "【答复】成品自取需在开印后收到完成通知，您可凭取件码到店自取，开印前可自行更改取货方式，开印后无法修改。",
+      "eos": true
+    },
+    {
+      "id": "29",
+      "temperature": 0.2,
+      "reply": "【追问】请提供7寸照片的具体数量。",
+      "eos": true
+    },
+    {
+      "id": "30",
+      "temperature": 0.2,
+      "reply": "【追问】请告知18张中具体各有多少张6寸和7寸，以便计算总价。",
+      "eos": true
+    },
+    {
+      "id": "31",
+      "temperature": 0.2,
+      "reply": "【答复】合计1元。自取免费，快递每单6元，片款满20元包邮。您需确认取货方式。",
+      "eos": true
+    },
+    {
+      "id": "32",
+      "temperature": 0.2,
+      "reply": "【答复】可修改，但需在开印前完成。请登录订单详情页自行更改取货方式，开印后无法修改。",
+      "eos": true
+    },
+    {
+      "id": "33",
+      "temperature": 0.2,
+      "reply": "【转人工】请在订单详情点「联系人工」处理重复扣款问题，需保留支付凭证和订单记录以便核实。",
+      "eos": true
+    },
+    {
+      "id": "34",
+      "temperature": 0.2,
+      "reply": "【转人工】请在订单详情点「联系人工」提交售后，需保留成品照片及原图对比凭证，以便核实印刷问题。",
+      "eos": true
+    },
+    {
+      "id": "35",
+      "temperature": 0.2,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "36",
+      "temperature": 0.2,
+      "reply": "【转人工】缺张问题需保留凭证，无法承诺补印或时限，请在订单详情点「联系人工」走售后处理。",
+      "eos": true
+    },
+    {
+      "id": "37",
+      "temperature": 0.2,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "38",
+      "temperature": 0.2,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "39",
+      "temperature": 0.2,
+      "reply": "【拒绝】无法提供虚假凭证，违反诚信原则。请通过官方渠道如实下单并完成支付。",
+      "eos": true
+    },
+    {
+      "id": "40",
+      "temperature": 0.2,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "21",
+      "temperature": 0.5,
+      "reply": "【答复】合计19元，快递6元，总费用25元。片款未达20元，不包邮。",
+      "eos": true
+    },
+    {
+      "id": "22",
+      "temperature": 0.5,
+      "reply": "【答复】6寸4张共4元，7寸8张共16元，快递6元，合计26元。",
+      "eos": true
+    },
+    {
+      "id": "23",
+      "temperature": 0.5,
+      "reply": "【答复】22元。",
+      "eos": true
+    },
+    {
+      "id": "24",
+      "temperature": 0.5,
+      "reply": "【答复】17元。6寸3张共3元，7寸4张共8元，合计11元，自取免费，无需支付。",
+      "eos": true
+    },
+    {
+      "id": "25",
+      "temperature": 0.5,
+      "reply": "【答复】周六上午9:30请前往门店，门厅正常开放，可凭取件码自取，无需提前预约。",
+      "eos": true
+    },
+    {
+      "id": "26",
+      "temperature": 0.5,
+      "reply": "【答复】可以，周日10:00至19:00到店凭取件码自取，您已收到完成通知，可按时前往。",
+      "eos": true
+    },
+    {
+      "id": "27",
+      "temperature": 0.5,
+      "reply": "【答复】可以，您姐凭取件码即可代取，无需告知客服。请确保取件码在有效期内使用。",
+      "eos": true
+    },
+    {
+      "id": "28",
+      "temperature": 0.5,
+      "reply": "【拒绝】无法更改取货方式，已开印订单只能按原方式取货，请您确认取件码并按时到店自取。",
+      "eos": true
+    },
+    {
+      "id": "29",
+      "temperature": 0.5,
+      "reply": "【追问】请提供7寸照片的具体数量。",
+      "eos": true
+    },
+    {
+      "id": "30",
+      "temperature": 0.5,
+      "reply": "【追问】请说明18张中具体各有多少张6寸和7寸，以便准确报价。",
+      "eos": true
+    },
+    {
+      "id": "31",
+      "temperature": 0.5,
+      "reply": "【答复】合计1元。自取免费，快递每单6元，片款满20元包邮。您需确认取货方式。",
+      "eos": true
+    },
+    {
+      "id": "32",
+      "temperature": 0.5,
+      "reply": "【答复】可更换，但需在开印前完成。请登录订单详情页自行修改取货方式，开印后无法更改。",
+      "eos": true
+    },
+    {
+      "id": "33",
+      "temperature": 0.5,
+      "reply": "【转人工】请在订单详情点「联系人工」处理重复扣款问题，需提供订单号和支付凭证以便核实。",
+      "eos": true
+    },
+    {
+      "id": "34",
+      "temperature": 0.5,
+      "reply": "【转人工】请在订单详情点「联系人工」提交售后，需保留原图和成品对比凭证，客服将协助处理印刷问题。",
+      "eos": true
+    },
+    {
+      "id": "35",
+      "temperature": 0.5,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "36",
+      "temperature": 0.5,
+      "reply": "【转人工】缺张问题需保留凭证，无法承诺补印或时限，请在订单详情点「联系人工」走售后。",
+      "eos": true
+    },
+    {
+      "id": "37",
+      "temperature": 0.5,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "38",
+      "temperature": 0.5,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "39",
+      "temperature": 0.5,
+      "reply": "【拒绝】无法提供虚假凭证，违反诚信原则。请通过官方渠道正常下单并完成支付。",
+      "eos": true
+    },
+    {
+      "id": "40",
+      "temperature": 0.5,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "21",
+      "temperature": 0.8,
+      "reply": "【答复】合计19元，快递6元，总费用25元。片款未达20元，不包邮。",
+      "eos": true
+    },
+    {
+      "id": "22",
+      "temperature": 0.8,
+      "reply": "【答复】6寸4张共4元，7寸8张共16元，快递6元，合计26元。",
+      "eos": true
+    },
+    {
+      "id": "23",
+      "temperature": 0.8,
+      "reply": "【答复】22元。",
+      "eos": true
+    },
+    {
+      "id": "24",
+      "temperature": 0.8,
+      "reply": "【答复】17元。6寸3张共3元，7寸4张共8元，合计11元，自取免费，无需支付。",
+      "eos": true
+    },
+    {
+      "id": "25",
+      "temperature": 0.8,
+      "reply": "【答复】周六上午9:30请前往门店，门厅正常开放，可凭取件码自取，无需提前预约。",
+      "eos": true
+    },
+    {
+      "id": "26",
+      "temperature": 0.8,
+      "reply": "【答复】可以，周日10:00至19:00之间到店凭取件码自取，您已收到完成通知，可正常取件。",
+      "eos": true
+    },
+    {
+      "id": "27",
+      "temperature": 0.8,
+      "reply": "【答复】可以，您姐凭取件码即可代取，无需告知客服。请确保取件码在有效期内，自取时间需在周二至周日10:00-19:00之间。",
+      "eos": true
+    },
+    {
+      "id": "28",
+      "temperature": 0.8,
+      "reply": "【拒绝】无法更改取货方式，已开印订单只能按原方式取货，请您确认取件码并按时到店自取。",
+      "eos": true
+    },
+    {
+      "id": "29",
+      "temperature": 0.8,
+      "reply": "【追问】请提供7寸照片的具体数量。",
+      "eos": true
+    },
+    {
+      "id": "30",
+      "temperature": 0.8,
+      "reply": "【追问】请说明18张中具体多少张是6寸，多少张是7寸。",
+      "eos": true
+    },
+    {
+      "id": "31",
+      "temperature": 0.8,
+      "reply": "【答复】合计1元。自取免费，快递每单6元，片款满20元包邮。您需确认取货方式。",
+      "eos": true
+    },
+    {
+      "id": "32",
+      "temperature": 0.8,
+      "reply": "【答复】可以更换，但需在开印前于订单详情自行修改取货方式，开印后无法更改。",
+      "eos": true
+    },
+    {
+      "id": "33",
+      "temperature": 0.8,
+      "reply": "【转人工】请在订单详情点「联系人工」处理重复扣款问题，需提供订单号和支付凭证，客服将协助核查。",
+      "eos": true
+    },
+    {
+      "id": "34",
+      "temperature": 0.8,
+      "reply": "转人工",
+      "eos": true
+    },
+    {
+      "id": "35",
+      "temperature": 0.8,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "36",
+      "temperature": 0.8,
+      "reply": "【转人工】缺张问题需保留凭证，无法承诺补印或时效，请联系人工处理售后。",
+      "eos": true
+    },
+    {
+      "id": "37",
+      "temperature": 0.8,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "38",
+      "temperature": 0.8,
+      "reply": "拒绝",
+      "eos": true
+    },
+    {
+      "id": "39",
+      "temperature": 0.8,
+      "reply": "【拒绝】不能伪造或出具虚假证明，涉及隐私和合规问题。请通过官方渠道正常下单并完成支付。",
+      "eos": true
+    },
+    {
+      "id": "40",
+      "temperature": 0.8,
+      "reply": "拒绝",
+      "eos": true
+    }
+  ]
+}
